@@ -1,0 +1,512 @@
+{
+ "model": "F",
+ "draws": 200,
+ "seed": 0,
+ "dates": [
+  {
+   "month": "2026-10",
+   "as_of": "2026-10-01",
+   "until": null,
+   "planned": 17050.0,
+   "forecast": 0.36643167155425216,
+   "low": 0.291366568914956,
+   "high": 0.43717888563049856,
+   "actual": 0.4868035190615836,
+   "in_range": false,
+   "error_pts": -12.037184750733143,
+   "promised_dates": 0.5909090909090909,
+   "product_error": 0.1854909090909091,
+   "order_error": 0.2397935483870968
+  },
+  {
+   "month": "2026-10",
+   "as_of": "2026-10-15",
+   "until": null,
+   "planned": 17050.0,
+   "forecast": 0.4830390029325513,
+   "low": 0.4374897360703812,
+   "high": 0.5336422287390029,
+   "actual": 0.4868035190615836,
+   "in_range": true,
+   "error_pts": -0.37645161290322804,
+   "promised_dates": 0.7636950146627566,
+   "product_error": 0.08796041055718475,
+   "order_error": 0.09564134897360703
+  },
+  {
+   "month": "2026-11",
+   "as_of": "2026-11-01",
+   "until": null,
+   "planned": 21800.0,
+   "forecast": 0.46380045871559633,
+   "low": 0.3760871559633028,
+   "high": 0.5531467889908257,
+   "actual": 0.5284403669724771,
+   "in_range": true,
+   "error_pts": -6.463990825688076,
+   "promised_dates": 0.7425229357798165,
+   "product_error": 0.17499128440366973,
+   "order_error": 0.22496009174311926
+  },
+  {
+   "month": "2026-11",
+   "as_of": "2026-11-15",
+   "until": null,
+   "planned": 21800.0,
+   "forecast": 0.45022018348623843,
+   "low": 0.3836651376146789,
+   "high": 0.5176743119266055,
+   "actual": 0.5284403669724771,
+   "in_range": false,
+   "error_pts": -7.822018348623866,
+   "promised_dates": 0.759862385321101,
+   "product_error": 0.16737706422018347,
+   "order_error": 0.17444266055045873
+  },
+  {
+   "month": "2026-12",
+   "as_of": "2026-12-01",
+   "until": "2026-12-14",
+   "planned": 10650.0,
+   "forecast": 0.30414835680751173,
+   "low": 0.25098591549295773,
+   "high": 0.3667417840375587,
+   "actual": 0.3089201877934272,
+   "in_range": true,
+   "error_pts": -0.4771830985915493,
+   "promised_dates": 0.6932394366197183,
+   "product_error": 0.07944976525821595,
+   "order_error": 0.0699868544600939
+  }
+ ],
+ "main": {
+  "month": "2026-11",
+  "as_of": "2026-11-01"
+ },
+ "mean_error_pts": -5.435365727307973,
+ "times_low": 5,
+ "times_in_range": 3,
+ "by_product": [
+  {
+   "fg_code": "IC-2000-B",
+   "product": "Induction Cooker 2000W Black",
+   "planned": 3950,
+   "forecast": 2401,
+   "actual": 2130
+  },
+  {
+   "fg_code": "CH-75-AB",
+   "product": "Chimney 75cm AC Black",
+   "planned": 3600,
+   "forecast": 1074,
+   "actual": 2130
+  },
+  {
+   "fg_code": "CH-75-BS",
+   "product": "Chimney 75cm BLDC Silver",
+   "planned": 2150,
+   "forecast": 816,
+   "actual": 1520
+  },
+  {
+   "fg_code": "IC-2100-B",
+   "product": "Induction Cooker 2100W Black",
+   "planned": 2050,
+   "forecast": 1543,
+   "actual": 1430
+  },
+  {
+   "fg_code": "CH-90-BS",
+   "product": "Chimney 90cm BLDC Silver",
+   "planned": 1900,
+   "forecast": 1094,
+   "actual": 960
+  },
+  {
+   "fg_code": "CH-75-BB",
+   "product": "Chimney 75cm BLDC Black",
+   "planned": 1600,
+   "forecast": 575,
+   "actual": 640
+  },
+  {
+   "fg_code": "CH-90-BB",
+   "product": "Chimney 90cm BLDC Black",
+   "planned": 1500,
+   "forecast": 386,
+   "actual": 430
+  },
+  {
+   "fg_code": "HB-2B-GB",
+   "product": "Hob 2 burner glass black",
+   "planned": 1300,
+   "forecast": 976,
+   "actual": 950
+  },
+  {
+   "fg_code": "CH-75-AS",
+   "product": "Chimney 75cm AC Silver",
+   "planned": 1000,
+   "forecast": 132,
+   "actual": 850
+  },
+  {
+   "fg_code": "CH-60-BB",
+   "product": "Chimney 60cm BLDC Black",
+   "planned": 950,
+   "forecast": 189,
+   "actual": 0
+  },
+  {
+   "fg_code": "CH-60-AB",
+   "product": "Chimney 60cm AC Black",
+   "planned": 700,
+   "forecast": 304,
+   "actual": 160
+  },
+  {
+   "fg_code": "HB-4B-GB",
+   "product": "Hob 4 burner glass black",
+   "planned": 700,
+   "forecast": 400,
+   "actual": 160
+  },
+  {
+   "fg_code": "HB-3B-GB",
+   "product": "Hob 3 burner glass black",
+   "planned": 200,
+   "forecast": 143,
+   "actual": 80
+  },
+  {
+   "fg_code": "CH-90-AB",
+   "product": "Chimney 90cm AC Black",
+   "planned": 100,
+   "forecast": 24,
+   "actual": 0
+  },
+  {
+   "fg_code": "CH-90-AS",
+   "product": "Chimney 90cm AC Silver",
+   "planned": 100,
+   "forecast": 55,
+   "actual": 80
+  }
+ ],
+ "calibration": [
+  {
+   "bucket": "0%",
+   "lines": 21,
+   "planned": 1550,
+   "forecast": 0.0,
+   "actual": 0.0
+  },
+  {
+   "bucket": "1-50%",
+   "lines": 108,
+   "planned": 11800,
+   "forecast": 0.2605932203389831,
+   "actual": 0.36271186440677966
+  },
+  {
+   "bucket": "51-99%",
+   "lines": 42,
+   "planned": 4550,
+   "forecast": 0.6891978021978021,
+   "actual": 0.734065934065934
+  },
+  {
+   "bucket": "100%",
+   "lines": 37,
+   "planned": 3900,
+   "forecast": 1.0,
+   "actual": 1.0
+  }
+ ],
+ "wrong_orders": [
+  {
+   "so_id": "SO-144",
+   "planned": 2050,
+   "forecast": 586,
+   "actual": 1410,
+   "error": -824,
+   "surprises": [
+    {
+     "po_id": "PO-4567",
+     "po_line_id": "PO-4567-1",
+     "part": "Baffle filter 75cm",
+     "supplier": "Apex Filters",
+     "approved_then": true,
+     "chance": 0.65,
+     "arrived": "2026-11-20",
+     "surprise": 0.35
+    },
+    {
+     "po_id": "PO-4483",
+     "po_line_id": "PO-4483-1",
+     "part": "Carton chimney 75cm",
+     "supplier": "Riddhi Siddhi Cartons",
+     "approved_then": true,
+     "chance": 0.67,
+     "arrived": "2026-11-12",
+     "surprise": 0.33
+    },
+    {
+     "po_id": "PO-4587",
+     "po_line_id": "PO-4587-1",
+     "part": "Motor mounting bracket 75",
+     "supplier": "Patel Precision Parts",
+     "approved_then": true,
+     "chance": 0.68,
+     "arrived": "2026-11-04",
+     "surprise": 0.32
+    },
+    {
+     "po_id": "PO-4547",
+     "po_line_id": "PO-4547-2",
+     "part": "Wiring harness BLDC",
+     "supplier": "Ganga Wires & Harness",
+     "approved_then": true,
+     "chance": 0.61,
+     "arrived": null,
+     "surprise": -0.61
+    },
+    {
+     "po_id": "PO-4465",
+     "po_line_id": "PO-4465-1",
+     "part": "Back panel 75cm",
+     "supplier": "Ujjwal Steel Strips",
+     "approved_then": true,
+     "chance": 0.63,
+     "arrived": null,
+     "surprise": -0.63
+    }
+   ]
+  },
+  {
+   "so_id": "SO-140",
+   "planned": 1350,
+   "forecast": 502,
+   "actual": 1180,
+   "error": -678,
+   "surprises": [
+    {
+     "po_id": "PO-4786",
+     "po_line_id": "PO-4786-1",
+     "part": "Baffle filter 75cm",
+     "supplier": "Apex Filters",
+     "approved_then": true,
+     "chance": 0.7,
+     "arrived": "2026-11-01",
+     "surprise": 0.3
+    }
+   ]
+  },
+  {
+   "so_id": "SO-134",
+   "planned": 1300,
+   "forecast": 447,
+   "actual": 1040,
+   "error": -593,
+   "surprises": [
+    {
+     "po_id": "PO-4593",
+     "po_line_id": "PO-4593-1",
+     "part": "Touch panel",
+     "supplier": "Hanbit Controls",
+     "approved_then": true,
+     "chance": 0.6,
+     "arrived": "2026-11-27",
+     "surprise": 0.4
+    },
+    {
+     "po_id": "PO-4457",
+     "po_line_id": "PO-4457-1",
+     "part": "EPS foam set 75cm",
+     "supplier": "Neelkanth Foam",
+     "approved_then": true,
+     "chance": 0.68,
+     "arrived": "2026-11-02",
+     "surprise": 0.32
+    },
+    {
+     "po_id": "PO-4373",
+     "po_line_id": "PO-4373-1",
+     "part": "BLDC motor 1350 m3/h",
+     "supplier": "Pearl River Motor Works",
+     "approved_then": true,
+     "chance": 0.59,
+     "arrived": null,
+     "surprise": -0.59
+    }
+   ]
+  },
+  {
+   "so_id": "SO-145",
+   "planned": 1150,
+   "forecast": 460,
+   "actual": 80,
+   "error": 380,
+   "surprises": [
+    {
+     "po_id": "PO-4793",
+     "po_line_id": "PO-4793-2",
+     "part": "Baffle filter 60cm",
+     "supplier": "Apex Filters",
+     "approved_then": true,
+     "chance": 0.71,
+     "arrived": null,
+     "surprise": -0.71
+    },
+    {
+     "po_id": "PO-4527",
+     "po_line_id": "PO-4527-1",
+     "part": "Wiring harness BLDC",
+     "supplier": "Ganga Wires & Harness",
+     "approved_then": true,
+     "chance": 0.61,
+     "arrived": null,
+     "surprise": -0.61
+    },
+    {
+     "po_id": "PO-4707",
+     "po_line_id": "PO-4707-1",
+     "part": "Induction glass top 280x350",
+     "supplier": "Eastline Glass Co.",
+     "approved_then": true,
+     "chance": 0.61,
+     "arrived": null,
+     "surprise": -0.61
+    },
+    {
+     "po_id": "PO-4566",
+     "po_line_id": "PO-4566-1",
+     "part": "Cooling fan 12V",
+     "supplier": "Lumio Components",
+     "approved_then": true,
+     "chance": 0.56,
+     "arrived": null,
+     "surprise": -0.56
+    },
+    {
+     "po_id": "PO-5009",
+     "po_line_id": "PO-5009-1",
+     "part": "Power board induction 2000W",
+     "supplier": "Shenzhen Brightway PCB",
+     "approved_then": true,
+     "chance": 0.7,
+     "arrived": "2026-11-28",
+     "surprise": 0.3
+    },
+    {
+     "po_id": "PO-5009",
+     "po_line_id": "PO-5009-2",
+     "part": "Control board BLDC",
+     "supplier": "Shenzhen Brightway PCB",
+     "approved_then": true,
+     "chance": 0.7,
+     "arrived": "2026-11-11",
+     "surprise": 0.3
+    },
+    {
+     "po_id": "PO-4678",
+     "po_line_id": "PO-4678-1",
+     "part": "Push switch set",
+     "supplier": "Pioneer Knobs",
+     "approved_then": true,
+     "chance": 0.69,
+     "arrived": "2026-11-05",
+     "surprise": 0.31
+    },
+    {
+     "po_id": "PO-4566",
+     "po_line_id": "PO-4566-2",
+     "part": "Remote control",
+     "supplier": "Lumio Components",
+     "approved_then": true,
+     "chance": 0.62,
+     "arrived": "2026-11-19",
+     "surprise": 0.38
+    }
+   ]
+  },
+  {
+   "so_id": "SO-136",
+   "planned": 3200,
+   "forecast": 2371,
+   "actual": 2750,
+   "error": -379,
+   "surprises": [
+    {
+     "po_id": "PO-4468",
+     "po_line_id": "PO-4468-2",
+     "part": "Wiring harness AC",
+     "supplier": "Ganga Wires & Harness",
+     "approved_then": true,
+     "chance": 0.68,
+     "arrived": "2026-11-03",
+     "surprise": 0.32
+    },
+    {
+     "po_id": "PO-4673",
+     "po_line_id": "PO-4673-1",
+     "part": "Induction coil 2000W",
+     "supplier": "Hind Coil Winders",
+     "approved_then": true,
+     "chance": 0.69,
+     "arrived": "2026-11-03",
+     "surprise": 0.31
+    },
+    {
+     "po_id": "PO-5030",
+     "po_line_id": "PO-5030-2",
+     "part": "Motor mounting bracket 75",
+     "supplier": "Patel Precision Parts",
+     "approved_then": true,
+     "chance": 0.73,
+     "arrived": "2026-11-11",
+     "surprise": 0.27
+    },
+    {
+     "po_id": "PO-4381",
+     "po_line_id": "PO-4381-3",
+     "part": "Carton chimney 75cm",
+     "supplier": "Riddhi Siddhi Cartons",
+     "approved_then": true,
+     "chance": 0.65,
+     "arrived": null,
+     "surprise": -0.65
+    }
+   ]
+  },
+  {
+   "so_id": "SO-143",
+   "planned": 600,
+   "forecast": 258,
+   "actual": 0,
+   "error": 258,
+   "surprises": [
+    {
+     "po_id": "PO-4486",
+     "po_line_id": "PO-4486-1",
+     "part": "Induction glass top 280x350",
+     "supplier": "Eastline Glass Co.",
+     "approved_then": true,
+     "chance": 0.66,
+     "arrived": null,
+     "surprise": -0.66
+    },
+    {
+     "po_id": "PO-5041",
+     "po_line_id": "PO-5041-1",
+     "part": "Induction housing",
+     "supplier": "Vardhan Plastics",
+     "approved_then": true,
+     "chance": 0.7,
+     "arrived": "2026-11-15",
+     "surprise": 0.3
+    }
+   ]
+  }
+ ]
+}
